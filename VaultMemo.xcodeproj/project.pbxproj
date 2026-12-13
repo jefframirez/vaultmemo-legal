@@ -1,0 +1,421 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		71823766394F455C8A9CE22B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CaptureView.swift;
+			sourceTree = "<group>";
+		};
+		2A6E38047C5F65A29D6BC6C7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = MarkdownNote.swift;
+			sourceTree = "<group>";
+		};
+		BA152F10410B3673F965CBD5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProAccess.swift;
+			sourceTree = "<group>";
+		};
+		7B4B745E4888F72BD44DC325 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = VaultFolder.swift;
+			sourceTree = "<group>";
+		};
+		C0664CFDE4B8F8EB83086A9B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = VoiceCapture.swift;
+			sourceTree = "<group>";
+		};
+		74EED62C39503F38E844BA20 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = VaultMemoTests.swift;
+			sourceTree = "<group>";
+		};
+		FDADE341EF7B31E258D4EB8B = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = VaultMemo.storekit;
+			sourceTree = "<group>";
+		};
+		B789429F7AE80828FEE6A101 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		5B07F1BE68C29DE797F25D2F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xml;
+			path = PrivacyInfo.xcprivacy;
+			sourceTree = "<group>";
+		};
+		4145DC7F51964BCABE436CFB = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		25A6634263C1B1F6FC4697A0 = {
+			isa = PBXGroup;
+			children = (
+				71823766394F455C8A9CE22B,
+				2A6E38047C5F65A29D6BC6C7,
+				BA152F10410B3673F965CBD5,
+				7B4B745E4888F72BD44DC325,
+				C0664CFDE4B8F8EB83086A9B,
+				B789429F7AE80828FEE6A101,
+				5B07F1BE68C29DE797F25D2F,
+				4145DC7F51964BCABE436CFB,
+			);
+			sourceTree = "<group>";
+			path = VaultMemo;
+		};
+		59830EBC3A4184110566BF1A = {
+			isa = PBXGroup;
+			children = (
+				74EED62C39503F38E844BA20,
+			);
+			sourceTree = "<group>";
+			path = VaultMemoTests;
+		};
+		6192495FF920C08C9232F015 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = VaultMemo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		14055CF8DFB31F988D1AA585 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = VaultMemoTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		0A3E27B8CA818264D75C8D81 = {
+			isa = PBXGroup;
+			children = (
+				6192495FF920C08C9232F015,
+				14055CF8DFB31F988D1AA585,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4813494D137E1631BBA301D5 = {
+			isa = PBXGroup;
+			children = (
+				25A6634263C1B1F6FC4697A0,
+				59830EBC3A4184110566BF1A,
+				FDADE341EF7B31E258D4EB8B,
+				0A3E27B8CA818264D75C8D81,
+			);
+			sourceTree = "<group>";
+		};
+		73EBF6644258C120893E685D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		0B0C687DF8B6B8DC790B519C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				ENABLE_TESTABILITY = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = Release;
+		};
+		DF10D92617D0252A0BF9C919 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73EBF6644258C120893E685D,
+				0B0C687DF8B6B8DC790B519C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2EC0868A1D962AA37B808A04 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaultmemo.app;
+				INFOPLIST_FILE = VaultMemo/Info.plist;
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		7386B038FD2868A8D2F1AC25 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaultmemo.app;
+				INFOPLIST_FILE = VaultMemo/Info.plist;
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		10D5E13462DB05C481A19EA4 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EC0868A1D962AA37B808A04,
+				7386B038FD2868A8D2F1AC25,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		404F617A840D6C6BB42DFEC5 = {
+			isa = PBXBuildFile;
+			fileRef = 71823766394F455C8A9CE22B;
+		};
+		67E1C29CA4A75DAD6B0E0C36 = {
+			isa = PBXBuildFile;
+			fileRef = 2A6E38047C5F65A29D6BC6C7;
+		};
+		752CB402D51CBB9D7C400316 = {
+			isa = PBXBuildFile;
+			fileRef = BA152F10410B3673F965CBD5;
+		};
+		A6D3CFBFAD0A3958F090A6D5 = {
+			isa = PBXBuildFile;
+			fileRef = 7B4B745E4888F72BD44DC325;
+		};
+		377C5A974BCD2AE0D59803DC = {
+			isa = PBXBuildFile;
+			fileRef = C0664CFDE4B8F8EB83086A9B;
+		};
+		A491B79DF807234FB5BF1222 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				404F617A840D6C6BB42DFEC5,
+				67E1C29CA4A75DAD6B0E0C36,
+				752CB402D51CBB9D7C400316,
+				A6D3CFBFAD0A3958F090A6D5,
+				377C5A974BCD2AE0D59803DC,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFE0E0A4A398092E44FCBF28 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA07D0C687CA5CAF25278ED0 = {
+			isa = PBXBuildFile;
+			fileRef = B789429F7AE80828FEE6A101;
+		};
+		210734226D9ECAED29948AD2 = {
+			isa = PBXBuildFile;
+			fileRef = 5B07F1BE68C29DE797F25D2F;
+		};
+		EED7ED64E7549E47FF629038 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA07D0C687CA5CAF25278ED0,
+				210734226D9ECAED29948AD2,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C8D61D7897670A7D0E26A68 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10D5E13462DB05C481A19EA4;
+			buildPhases = (
+				A491B79DF807234FB5BF1222,
+				CFE0E0A4A398092E44FCBF28,
+				EED7ED64E7549E47FF629038,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VaultMemo;
+			productName = VaultMemo;
+			productReference = 6192495FF920C08C9232F015;
+			productType = "com.apple.product-type.application";
+		};
+		1241936D4DD3AAD68FE7BFBD = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = 7C8D61D7897670A7D0E26A68;
+			remoteInfo = VaultMemo;
+		};
+		8CE3E71EF8635D2BF27913BB = {
+			isa = PBXTargetDependency;
+			target = 7C8D61D7897670A7D0E26A68;
+			targetProxy = 1241936D4DD3AAD68FE7BFBD;
+		};
+		F45139081241A35E0F8ABB96 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaultmemo.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VaultMemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VaultMemo";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		A50B1C019BB0BE9F9FBD5649 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = com.vaultmemo.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VaultMemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VaultMemo";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		89508DC1B8A95E451C0537AA = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F45139081241A35E0F8ABB96,
+				A50B1C019BB0BE9F9FBD5649,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		082DF4A3A74E502EA9FEB616 = {
+			isa = PBXBuildFile;
+			fileRef = 74EED62C39503F38E844BA20;
+		};
+		BE4C208AB481F2BDE9C82FC1 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				082DF4A3A74E502EA9FEB616,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2E4EA4F2CAF580F84D398E2 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CB0405882B52BEF05F50677 = {
+			isa = PBXBuildFile;
+			fileRef = FDADE341EF7B31E258D4EB8B;
+		};
+		857AFD11285DD61ABA22EB8F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CB0405882B52BEF05F50677,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9DCAF79DE56ECAD04F7C1605 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89508DC1B8A95E451C0537AA;
+			buildPhases = (
+				BE4C208AB481F2BDE9C82FC1,
+				A2E4EA4F2CAF580F84D398E2,
+				857AFD11285DD61ABA22EB8F,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8CE3E71EF8635D2BF27913BB,
+			);
+			name = VaultMemoTests;
+			productName = VaultMemoTests;
+			productReference = 14055CF8DFB31F988D1AA585;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		244210E48437B6556980A702 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				TargetAttributes = {
+					7C8D61D7897670A7D0E26A68 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					9DCAF79DE56ECAD04F7C1605 = {
+						TestTargetID = 7C8D61D7897670A7D0E26A68;
+					};
+				};
+			};
+			buildConfigurationList = DF10D92617D0252A0BF9C919;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4813494D137E1631BBA301D5;
+			productRefGroup = 0A3E27B8CA818264D75C8D81;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7C8D61D7897670A7D0E26A68,
+				9DCAF79DE56ECAD04F7C1605,
+			);
+		};
+	};
+	rootObject = 244210E48437B6556980A702;
+}

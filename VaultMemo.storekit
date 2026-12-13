@@ -1,0 +1,71 @@
+{
+  "identifier": "303F1DDE-36E7-4859-A8C7-3EEE53AD2510",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [
+    {
+      "id": "B291ED14-1CD9-4DB8-AA82-6D07A0630BCC",
+      "localizations": [
+        {
+          "customAppName": "VaultMemo",
+          "locale": "en_US",
+          "displayName": "VaultMemo Pro",
+          "description": "Unlimited voice memo saves"
+        }
+      ],
+      "name": "VaultMemo Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "5.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "69740C59-77E5-4C77-A986-5E4EBD1CFE67",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited Markdown saves to your vault.",
+              "displayName": "Pro Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.vaultmemo.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Pro Monthly",
+          "subscriptionGroupID": "B291ED14-1CD9-4DB8-AA82-6D07A0630BCC",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "39.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6B3E7840-F036-4A1C-A145-B00B11B488F8",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited Markdown saves to your vault.",
+              "displayName": "Pro Annual",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.vaultmemo.pro.annual",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Pro Annual",
+          "subscriptionGroupID": "B291ED14-1CD9-4DB8-AA82-6D07A0630BCC",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
